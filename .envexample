@@ -1,0 +1,2 @@
+PORT=(aqui agregar el puerto)
+MONGO_URI=mongodb+srv://(aqui agg usuario del db):(contraseña del db)@cluster0.sbpcg2h.mongodb.net/agg nombre de la db?appName=(agg cluster)
